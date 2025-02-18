@@ -3,7 +3,7 @@
 
 ## Parts
 1. Install Git
-2. Git Cloning
+2. Git Cloning and token 
 
 ## Install Git
 To start i installed git on docker01 using `sudo apt install git-all'. After a lengthy install I was able to start cloning my github. I did need to move my repository to a separate one and add some files. After I was able to clone. 
