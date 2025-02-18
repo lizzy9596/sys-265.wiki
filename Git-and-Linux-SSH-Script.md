@@ -2,7 +2,7 @@
 
 
 ## Parts
-1. Install Git
+1. [Install GIT](https://github.com/lizzy9596/sys-265/wiki/Git-and-Linux-SSH-Script#install-git)
 2. Git Cloning and token 
 
 ## Install Git
