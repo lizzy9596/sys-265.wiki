@@ -4,6 +4,7 @@
 ## Parts
 1. [Install GIT](https://github.com/lizzy9596/sys-265/wiki/Git-and-Linux-SSH-Script#install-git)
 2. [Git cloning and tokens](https://github.com/lizzy9596/sys-265/wiki/Git-and-Linux-SSH-Script#cloning-git)
+3. 
 
 
 ## Install Git
