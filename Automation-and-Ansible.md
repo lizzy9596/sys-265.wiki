@@ -9,9 +9,10 @@ Please power down and say goodbye to web, nmon, and docker.
    * [Controller](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#controller)
    * [Ansible 1](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-1)
    * [Ansible 2](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-2)
+* 
 
 ## Networking
-To start we have three new VMs, they are on the LAN.
+To start we have three new VMs, they are on the LAN. Not joined to AD.
 
 ###  Controller
 
@@ -20,6 +21,11 @@ To start I configured the netplan with `nano /etc/netplan/00-installer-config.ya
 ![image](https://github.com/user-attachments/assets/59e716ab-447b-4c38-9172-ba20a10530f8)
 
 Next I set the hostname using `sudo hostnamectl set-hostname controller-elizabeth`. I made my sudo user Elizabeth with `sudo add user elizabeth` and `sudo add Elizabeth sudo`. After I made another sudo user called deployer. 
+
+After editing hostname I opened /etc/cloud/cloud.cfg to make sure hostname will not be changed 
+
+![image](https://github.com/user-attachments/assets/453446d1-b714-4a33-a013-723d2f8d7337)
+
 
 ###  Ansible 1
 To start I opened nmtui and configured as followed:
