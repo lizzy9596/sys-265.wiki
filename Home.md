@@ -7,6 +7,7 @@
 * [[DHCP lab]]
 * [[Docker Lab]]
 * [[[Git and Linux SSH Script]]
+* [[Automation and Ansible]]
 
 ## Projects
 * [[Network Management Project]]
