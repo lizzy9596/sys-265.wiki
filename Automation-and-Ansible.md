@@ -26,6 +26,10 @@ After editing hostname I opened /etc/cloud/cloud.cfg to make sure hostname will 
 
 ![image](https://github.com/user-attachments/assets/453446d1-b714-4a33-a013-723d2f8d7337)
 
+I needed to make sure that I can ssh into conroller to start I did `sudo nano /etc/ssh/sshd_config` and changed PermitRootLogin
+
+![image](https://github.com/user-attachments/assets/2010c6f0-c6f2-4758-b465-c96e36b511d5)
+
 
 ###  Ansible 1
 To start I opened nmtui and configured as followed:
