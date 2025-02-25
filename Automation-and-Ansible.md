@@ -9,7 +9,7 @@ Please power down and say goodbye to web, nmon, and docker.
    * [Controller](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#controller)
    * [Ansible 1](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-1)
    * [Ansible 2](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-2)
-* 
+* [Installing ansible](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#installing-ansible)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
@@ -40,3 +40,6 @@ I changed the hostname to ansible01-elizabeth and created a sudo user called dep
 
 ###  Ansible 2
 Following the same proccess as above I configured with the IP address 10.0.5.92 and hostname ansible02-elizabeth instead. 
+
+## Installing Ansible
+To start I installed ansible using `sudo apt install ansible sshpass python3-paramiko` 
