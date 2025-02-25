@@ -14,7 +14,11 @@ Please power down and say goodbye to web, nmon, and docker.
 To start we have three new VMs, they are on the LAN.
 
 ###  Controller
-IP: 10.0.5.90 
+
+To start I configured the netplan with `nano /etc/netplan/00-installer-config.yaml`
+
+![image](https://github.com/user-attachments/assets/86fa3a3f-4797-4252-bd11-88ce8664dee9)
+
 On controller, create a named sudo user (your name), & another sudo user named ‘deployer’
 
 ###  Ansible 1
