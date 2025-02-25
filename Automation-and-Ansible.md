@@ -11,7 +11,11 @@ Please power down and say goodbye to web, nmon, and docker.
    * [Ansible 2](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-2)
 
 ## Networking
+To start we have three new VMs, they are on the LAN.
+
 ###  Controller
+IP: 10.0.5.90 
+On controller, create a named sudo user (your name), & another sudo user named ‘deployer’
 
 ###  Ansible 1
 
