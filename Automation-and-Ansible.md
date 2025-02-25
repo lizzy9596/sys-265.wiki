@@ -15,7 +15,7 @@ To start we have three new VMs, they are on the LAN.
 
 ###  Controller
 
-To start I configured the netplan with `nano /etc/netplan/00-installer-config.yaml`
+To start I configured the netplan with `nano /etc/netplan/00-installer-config.yaml` After I applied the netplan
 
 ![image](https://github.com/user-attachments/assets/86fa3a3f-4797-4252-bd11-88ce8664dee9)
 
