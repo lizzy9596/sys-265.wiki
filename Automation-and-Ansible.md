@@ -17,10 +17,16 @@ To start we have three new VMs, they are on the LAN.
 
 To start I configured the netplan with `nano /etc/netplan/00-installer-config.yaml` After I applied the netplan
 
-![image](https://github.com/user-attachments/assets/86fa3a3f-4797-4252-bd11-88ce8664dee9)
+![image](https://github.com/user-attachments/assets/59e716ab-447b-4c38-9172-ba20a10530f8)
 
-On controller, create a named sudo user (your name), & another sudo user named ‘deployer’
+Next I set the hostname using `sudo hostnamectl set-hostname controller-elizabeth`. I made my sudo user Elizabeth with `sudo add user elizabeth` and `sudo add Elizabeth sudo`. After I made another sudo user called deployer. 
 
 ###  Ansible 1
+To start I opened nmtui and configured as followed:
+
+![image](https://github.com/user-attachments/assets/789e9ce0-3287-49d8-a298-4cdc6aff3743)
+
+I changed the hostname to ansible01-elizabeth and created a sudo user called deployer using: `sudo useradd deployer`, `passwd deployer` and `usermod -aG wheel deployer`.
 
 ###  Ansible 2
+Following the same proccess as above I configured with the IP address 10.0.5.92 and hostname ansible02-elizabeth instead. 
