@@ -10,6 +10,7 @@ Please power down and say goodbye to web, nmon, and docker.
    * [Ansible 1](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-1)
    * [Ansible 2](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-2)
 * [Installing ansible](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#installing-ansible)
+* [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#adjusting-sudoers)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
@@ -43,4 +44,13 @@ Following the same proccess as above I configured with the IP address 10.0.5.92 
 
 ## Installing Ansible
 To start I installed ansible using `sudo apt install ansible sshpass python3-paramiko` 
+![image](https://github.com/user-attachments/assets/06396f30-1a49-4608-80eb-ddf27cdfe4c9)
+
+## Adjusting Sudoers
+To start I created the directory  /etc/sudoers.d/sys265 in all three new systems.
+
+I then added the following to each. The following line allows the deployer sudo user to elevate without a password. 
+
+![image](https://github.com/user-attachments/assets/3f36fc7c-f25b-4bf1-b855-65d31ca0cfcc)
+
 
