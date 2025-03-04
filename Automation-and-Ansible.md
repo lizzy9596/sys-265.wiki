@@ -9,9 +9,9 @@ Please power down and say goodbye to web, nmon, and docker.
    * [Controller](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#controller)
    * [Ansible 1](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-1)
    * [Ansible 2](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-2)
-* [Installing ansible](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#installing-ansible)
-* [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#adjusting-sudoers)
-* [RSA Keypairs](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#RSA-keypair)
+* [Installing ansible](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#installing-ansible)
+* [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#adjusting-sudoers)
+* [RSA Keypairs](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#RSA-keypair)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
