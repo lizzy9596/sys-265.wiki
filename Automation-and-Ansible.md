@@ -13,6 +13,7 @@ Please power down and say goodbye to web, nmon, and docker.
 * [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#adjusting-sudoers)
 * [RSA Keypairs](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#RSA-keypair)
 * [First Run](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#First-Run)
+* [Webmin Install](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#webmin-playbook-installation)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
@@ -68,8 +69,6 @@ Now I'm able to ssh without a password.
 ## First Run
 Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the first ansible ping. (from lab)
 
-
-
 ```bash
 pwd
 mkdir -p ansible/roles
@@ -78,5 +77,25 @@ echo ansible1-hermione >> inventory.txt
 echo ansible2-hermione >> inventory.txt
 cat inventory.txt
 ansible all -m ping -i inventory.txt
+```
+Output of last command:
 
+![image](https://github.com/user-attachments/assets/e5d5685f-0d74-4589-8381-ca168d919539)
+
+Try a few ad-hoc operating system commands similar to the use of id below:
+
+![image](https://github.com/user-attachments/assets/85492f4d-65b7-4085-baa6-702d39f0ac60)
+
+Next I updated my inventory to categorize ansible02 host by type.  Then tested ping against just the hosts under the [webmin] tag.
+
+![image](https://github.com/user-attachments/assets/44319ceb-5430-442f-8cc4-4fd99563a429)
+
+## Webmin Playbook Installation
+Ansible Galaxy is similar to Docker Hub, and contains a rich set of Ansible scripts.  We are going to use a relatively simple script that installs an administration tool on Rocky server.
+
+```
+ansible-galaxy install semuadmin.webmin -p roles
+ls roles/
+```
+Next I configured the inventory so that ansible02 is in the webmin group.  Created a playbook called webmin.yml within the roles directory that has the displayed content.
 
