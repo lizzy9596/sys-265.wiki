@@ -11,6 +11,7 @@ Please power down and say goodbye to web, nmon, and docker.
    * [Ansible 2](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#ansible-2)
 * [Installing ansible](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#installing-ansible)
 * [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#adjusting-sudoers)
+* [RSA Keypairs](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#RSA-keypair)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
@@ -53,4 +54,10 @@ I then added the following to each. The following line allows the deployer sudo 
 
 ![image](https://github.com/user-attachments/assets/3f36fc7c-f25b-4bf1-b855-65d31ca0cfcc)
 
+## RSA keypair
 
+Next, as deployer on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on ansible01 and ansible02.
+
+I started as deployer on controller, with creating the keys with `ssh-keygen`. I then copied the key to my two ansible boxes with `ssh-copy-id  -i ~/.ssh/id_rsa.pub deployer@ansible01-elizabeth`. (Replacing ansible01 with 2). I then started the agent with `ssh-add -t 14400` to adjust the time.
+
+## First run
