@@ -12,6 +12,7 @@ Please power down and say goodbye to web, nmon, and docker.
 * [Installing ansible](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#installing-ansible)
 * [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#adjusting-sudoers)
 * [RSA Keypairs](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#RSA-keypair)
+* [First Run](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#First-Run)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
@@ -60,4 +61,22 @@ Next, as deployer on controller, create an RSA keypair with a passphrase protect
 
 I started as deployer on controller, with creating the keys with `ssh-keygen`. I then copied the key to my two ansible boxes with `ssh-copy-id  -i ~/.ssh/id_rsa.pub deployer@ansible01-elizabeth`. (Replacing ansible01 with 2). I then started the agent with `ssh-add -t 14400` to adjust the time.
 
-## First run
+Now I'm able to ssh without a password. 
+
+![image](https://github.com/user-attachments/assets/8ff2bd7b-e629-4818-affc-19d18f7a80b1)
+
+## First Run
+Setup the following directory hierarchy and inventory file on controller-yourname.  The assumption is that ansible1-yourname and ansible2-yourname resolve via DNS.  Run the first ansible ping. (from lab)
+
+
+
+```bash
+pwd
+mkdir -p ansible/roles
+cd ansible/
+echo ansible1-hermione >> inventory.txt
+echo ansible2-hermione >> inventory.txt
+cat inventory.txt
+ansible all -m ping -i inventory.txt
+
+
