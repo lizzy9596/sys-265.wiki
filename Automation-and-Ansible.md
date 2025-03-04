@@ -43,3 +43,4 @@ Following the same proccess as above I configured with the IP address 10.0.5.92 
 
 ## Installing Ansible
 To start I installed ansible using `sudo apt install ansible sshpass python3-paramiko` 
+
