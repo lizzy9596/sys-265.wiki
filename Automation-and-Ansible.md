@@ -154,3 +154,9 @@ Link: https://git.goober.cloud/matt/sys265-ansible/src/branch/main/webmin.yml
 ```
 
 To install I ran ansible-playbook -i inventory.txt roles/webmin.yml.
+I was able to login to it with root. HTTP://ansible02-elizabeth.elizabeth.elizabeth.local:10000.
+
+![image](https://github.com/user-attachments/assets/de7cb881-3f9f-4759-905a-aab7f66ccd09)
+
+
+
