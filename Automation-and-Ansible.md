@@ -167,9 +167,17 @@ First I got rid of ansible02 in inventory.txt(for deliverable 7).
  
 ![image](https://github.com/user-attachments/assets/47d1f66c-5ca7-46ac-9900-893933fbaf9f)
 
-Next I needed to install a ansible role. `ansible-galaxy role install allanroque.deploy_apache_server`
+Next I needed to install a Ansible role. `ansible-galaxy role install allanroque.deploy_apache_server`
 
-In the roles directory I created a new file apache.yml. 
+In the roles directory I created a new file apache.yml and added:
 
+![image](https://github.com/user-attachments/assets/d76b3513-3d13-45eb-85e2-61f46e47b525)
 
+I deployed the role successfully using.: `ansible-playbook -i inventory.txt roles/apache.yml`.
+
+![image](https://github.com/user-attachments/assets/b1d5943a-b7fc-4afc-9aef-8e642a3b689d)
+
+## Preparing MGMT01 for Ansible
+
+To start I had to download openSSH from the github https://github.com/PowerShell/Win32-OpenSSH/releases . 
 
