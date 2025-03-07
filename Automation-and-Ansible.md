@@ -97,5 +97,60 @@ Ansible Galaxy is similar to Docker Hub, and contains a rich set of Ansible scri
 ansible-galaxy install semuadmin.webmin -p roles
 ls roles/
 ```
-Next I configured the inventory so that ansible02 is in the webmin group.  Created a playbook called webmin.yml within the roles directory that has the displayed content.
+Next I configured the inventory so that ansible02 is in the webmin group.  Created a playbook called webmin.yml within the roles directory that has the displayed content: 
 
+![image](https://github.com/user-attachments/assets/574c6420-ae43-4f64-91b2-9609e022724b)
+
+The playbook didn't work so I used one from a fellow student created by Matt Compton. 
+Link: https://git.goober.cloud/matt/sys265-ansible/src/branch/main/webmin.yml
+
+
+
+```
+---
+- name: Install Webmin on CentOS
+  hosts: webmin
+  become: yes
+  tasks:
+    - name: Install required packages
+      yum:
+        name:
+          - wget
+          - perl
+          - perl-Net-SSLeay
+          - openssl
+          - perl-Encode-Detect
+          - perl-Data-Dumper
+        state: present
+
+    - name: Download Webmin RPM
+      get_url:
+        url: http://www.webmin.com/download/rpm/webmin-current.rpm
+        dest: /tmp/webmin-current.rpm
+
+    - name: Install Webmin
+      yum:
+        name: /tmp/webmin-current.rpm
+        state: present
+        disable_gpg_check: yes
+
+    - name: Add fireall rule
+      firewalld:
+        port: 10000/tcp
+        permanent: true
+        state: enabled
+
+    - name: ReStart firewall Service
+      service:
+        name: firewalld
+        state: restarted
+        enabled: yes
+
+    - name: Start Webmin Service
+      service:
+        name: webmin
+        state: started
+        enabled: yes
+```
+
+To install I ran ansible-playbook -i inventory.txt roles/webmin.yml.
