@@ -179,5 +179,4 @@ I deployed the role successfully using.: `ansible-playbook -i inventory.txt role
 
 ## Preparing MGMT01 for Ansible
 
-To start I had to download openSSH from the github https://github.com/PowerShell/Win32-OpenSSH/releases . 
-
+After having issues trying to install openssh I had to change the Windows Update to automatic in services. After I was able to install with `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`. 
