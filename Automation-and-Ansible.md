@@ -13,7 +13,8 @@ Please power down and say goodbye to web, nmon, and docker.
 * [Adjusting Sudoers](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#adjusting-sudoers)
 * [RSA Keypairs](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#RSA-keypair)
 * [First Run](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#First-Run)
-* [Webmin Install](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible/_edit#webmin-playbook-installation)
+* [Webmin Install](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#webmin-playbook-installation)
+* [Ansible Galaxy](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#Ansible-Galaxy)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
@@ -157,6 +158,18 @@ To install I ran ansible-playbook -i inventory.txt roles/webmin.yml.
 I was able to login to it with root. HTTP://ansible02-elizabeth.elizabeth.elizabeth.local:10000.
 
 ![image](https://github.com/user-attachments/assets/de7cb881-3f9f-4759-905a-aab7f66ccd09)
+
+## Ansible Galaxy
+
+To start, I had to look at the ansible website: galaxy.ansible.com. I was having some issues and decided to follow a classmates documentation on this step ( [Lily Poulits techjournal](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9006#ansible-galaxy) ).
+
+First I got rid of ansible02 in inventory.txt(for deliverable 7).
+ 
+![image](https://github.com/user-attachments/assets/47d1f66c-5ca7-46ac-9900-893933fbaf9f)
+
+Next I needed to install a ansible role. `ansible-galaxy role install allanroque.deploy_apache_server`
+
+In the roles directory I created a new file apache.yml. 
 
 
 
