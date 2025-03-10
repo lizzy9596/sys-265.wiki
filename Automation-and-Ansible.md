@@ -180,3 +180,16 @@ I deployed the role successfully using.: `ansible-playbook -i inventory.txt role
 ## Preparing MGMT01 for Ansible
 
 After having issues trying to install openssh I had to change the Windows Update to automatic in services. After I was able to install with `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`. 
+
+After I was able to!
+
+Next I needed to update the inventory file to add a new group called windows with mgmt1-elizabeth as the host in that group. I edited the inventory file as shown.
+
+![image](https://github.com/user-attachments/assets/24f82e45-2062-4a54-a936-0e4759f08845)
+
+Successful win_ping 
+![image](https://github.com/user-attachments/assets/f017e303-4385-45d0-acf1-3bde5788f372)
+
+## Preparing wks01
+Now I needed to prepare workstation for ssh.
+
