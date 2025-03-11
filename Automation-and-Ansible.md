@@ -207,4 +207,12 @@ Construct a new playbook within the roles directory called windows_software.yml.
 Playbook:
 ![image](https://github.com/user-attachments/assets/2c1b75f6-4426-4c25-b5e8-138434e058ca)
 
+Had this error:
+![image](https://github.com/user-attachments/assets/3bc2dc2b-7e07-4255-bd14-a0df879c3ff9)
+
+Troubleshooting:
+* Downloaded choclatey on each system from the website https://chocolatey.org/install
+* Spelling errors in the playbook
+* Restarting the systems
+
 
