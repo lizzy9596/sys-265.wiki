@@ -200,5 +200,5 @@ I did the same configuration as below but had difficukties. Heres how I troubles
 * Changed the Windows SSH default command line, with `New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force` ([source](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-server-configuration))
 * SSH into wks01 before I did the ansible 
 
-
-
+## Software deployment using win_chocolatey
+Construct a new playbook within the roles directory called windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [win_chocolatey](https://chocolatey.org/) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises. (from Lab)
