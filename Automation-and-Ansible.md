@@ -203,3 +203,8 @@ I did the same configuration as below but had difficukties. Heres how I troubles
 
 ## Software deployment using win_chocolatey
 Construct a new playbook within the roles directory called windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [win_chocolatey](https://chocolatey.org/) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises. (from Lab)
+
+Playbook:
+![image](https://github.com/user-attachments/assets/2c1b75f6-4426-4c25-b5e8-138434e058ca)
+
+
