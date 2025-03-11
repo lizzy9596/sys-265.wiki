@@ -192,4 +192,11 @@ Successful win_ping
 
 ## Preparing wks01
 Now I needed to prepare workstation for ssh.
+I did the same configuration as below but had difficukties. Heres how I troubleshooted:
+
+* Added a Firewall rule by going to firewall defender and adding port 22 as a rule.
+* Changed the Windows SSH default command line, with `New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force` ([source](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-server-configuration))
+* SSH into wks01 before I did the ansible 
+
+
 
