@@ -15,6 +15,8 @@ Please power down and say goodbye to web, nmon, and docker.
 * [First Run](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#First-Run)
 * [Webmin Install](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#webmin-playbook-installation)
 * [Ansible Galaxy](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#Ansible-Galaxy)
+* [Preparing mgmt](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#preparing-mgmt01-for-ansible)
+* [Preparing wks01](https://github.com/lizzy9596/sys-265/wiki/Automation-and-Ansible#preparing-wks01)
 
 ## Networking
 To start we have three new VMs, they are on the LAN. Not joined to AD.
