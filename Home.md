@@ -8,6 +8,7 @@
 * [[Docker Lab]]
 * [[[Git and Linux SSH Script]]
 * [[Automation and Ansible]]
+* [[AD Group Policy & SW Deployment]]
 
 ## Projects
 * [[Network Management Project]]
